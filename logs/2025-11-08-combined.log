@@ -1,0 +1,76 @@
+{"level":"info","message":"Login successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 00:27:27"}
+{"level":"info","message":"Login successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 02:28:26"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 02:35:38"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 02:35:39"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 02:35:39"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 02:38:15"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 02:38:16"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 02:38:16"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 02:38:31"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 02:38:31"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 02:38:31"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 02:38:56"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 02:38:56"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 02:38:56"}
+{"level":"info","message":"Login successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 02:39:49"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 02:42:47"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 02:42:47"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 02:42:47"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 02:44:12"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 02:44:12"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 02:44:12"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 02:47:19"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 02:47:19"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 02:47:19"}
+{"level":"info","message":"New user registered: samuelalisigwe22@gmail.com","timestamp":"2025-11-08 02:50:59"}
+{"level":"info","message":"OTP sent to samuelalisigwe22@gmail.com","timestamp":"2025-11-08 02:51:01"}
+{"level":"info","message":"Email verified: samuelalisigwe22@gmail.com","timestamp":"2025-11-08 02:52:20"}
+{"level":"info","message":"Login successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 02:54:03"}
+{"level":"info","message":"Password reset OTP sent to samuelalisigwe22@gmail.com","timestamp":"2025-11-08 02:57:04"}
+{"level":"info","message":"Password reset OTP sent to samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:09:18"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 03:10:33"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 03:10:33"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 03:10:33"}
+{"level":"info","message":"Password reset successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:10:34"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 03:10:55"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 03:10:55"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 03:10:55"}
+{"level":"info","message":"Login successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:12:20"}
+{"level":"info","message":"Password reset OTP sent to samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:12:42"}
+{"level":"info","message":"Password reset successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:13:15"}
+{"level":"info","message":"Login successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:13:32"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 03:15:09"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 03:15:09"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 03:15:09"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 03:15:30"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 03:15:31"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 03:15:31"}
+{"level":"info","message":"Password reset OTP sent to samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:16:19"}
+{"level":"info","message":"Password reset successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:16:58"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 03:17:51"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 03:17:52"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 03:17:52"}
+{"level":"info","message":"Password reset OTP sent to samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:17:58"}
+{"level":"info","message":"Password reset successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:18:24"}
+{"level":"info","message":"Login successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:20:39"}
+{"level":"info","message":"Login successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:21:57"}
+{"level":"info","message":"Login successful for samuelalisigwe22@gmail.com","timestamp":"2025-11-08 03:24:55"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 23:42:30"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 23:42:30"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 23:42:30"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 23:43:51"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 23:43:51"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 23:43:51"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 23:44:13"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 23:44:14"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 23:44:14"}
+{"level":"info","message":"New user registered: samuelalisigwe22@gmail.com","timestamp":"2025-11-08 23:45:59"}
+{"level":"info","message":"OTP sent to samuelalisigwe22@gmail.com","timestamp":"2025-11-08 23:46:01"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 23:47:01"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 23:47:01"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 23:47:01"}
+{"level":"info","message":"New user registered: samuelalisigwe22@gmail.com","timestamp":"2025-11-08 23:47:17"}
+{"level":"info","message":"OTP sent to samuelalisigwe22@gmail.com","timestamp":"2025-11-08 23:47:18"}
+{"level":"info","message":"Database connection established","timestamp":"2025-11-08 23:51:56"}
+{"level":"info","message":"Apollo Server started","timestamp":"2025-11-08 23:51:56"}
+{"level":"info","message":"API running → http://localhost:4000/graphql","timestamp":"2025-11-08 23:51:56"}
